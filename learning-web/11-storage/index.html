@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>11 - Stockage Local</title>
+  <style>
+    body { font-family: system-ui; max-width: 700px; margin: 2rem auto; padding: 1rem; }
+    input, button { padding: 0.5rem; margin: 0.25rem; }
+    .box { background: #f1f5f9; padding: 1rem; border-radius: 8px; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <a href="../index.html">← Retour</a>
+  <h1>Module 11 : LocalStorage & SessionStorage</h1>
+
+  <h2>LocalStorage (persiste)</h2>
+  <input type="text" id="ls-input" placeholder="Écrire quelque chose">
+  <button onclick="saveLS()">Sauvegarder</button>
+  <button onclick="loadLS()">Charger</button>
+  <button onclick="clearLS()">Effacer</button>
+  <div class="box" id="ls-out"></div>
+
+  <h2>SessionStorage (session uniquement)</h2>
+  <input type="text" id="ss-input" placeholder="Écrire quelque chose">
+  <button onclick="saveSS()">Sauvegarder</button>
+  <button onclick="loadSS()">Charger</button>
+  <div class="box" id="ss-out"></div>
+
+  <script>
+    function saveLS() {
+      localStorage.setItem('demo', document.getElementById('ls-input').value);
+      loadLS();
+    }
+    function loadLS() {
+      document.getElementById('ls-out').textContent = localStorage.getItem('demo') || '(vide)';
+    }
+    function clearLS() {
+      localStorage.removeItem('demo');
+      loadLS();
+    }
+    function saveSS() {
+      sessionStorage.setItem('demo', document.getElementById('ss-input').value);
+      loadSS();
+    }
+    function loadSS() {
+      document.getElementById('ss-out').textContent = sessionStorage.getItem('demo') || '(vide)';
+    }
+    loadLS(); loadSS();
+  </script>
+</body>
+</html>

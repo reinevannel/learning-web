@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>08 - Asynchrone</title>
+  <style>
+    body { font-family: system-ui; max-width: 700px; margin: 2rem auto; padding: 1rem; }
+    .result { background: #f1f5f9; padding: 1rem; border-radius: 8px; margin: 1rem 0; }
+    button { padding: 0.5rem 1rem; margin: 0.25rem; }
+  </style>
+</head>
+<body>
+  <a href="../index.html">← Retour</a>
+  <h1>Module 08 : JavaScript Asynchrone</h1>
+
+  <button onclick="demoPromise()">Promise</button>
+  <button onclick="demoAsync()">async/await</button>
+  <button onclick="demoFetch()">Fetch API</button>
+
+  <div class="result" id="result">Résultats ici</div>
+
+  <script>
+    const result = document.getElementById('result');
+
+    function demoPromise() {
+      result.innerHTML = 'Chargement...';
+      new Promise((resolve) => {
+        setTimeout(() => resolve('Données reçues après 1s !'), 1000);
+      }).then(data => {
+        result.innerHTML = data;
+      });
+    }
+
+    async function demoAsync() {
+      result.innerHTML = 'Chargement async...';
+      const data = await new Promise(r => setTimeout(() => r('Résultat async/await'), 800));
+      result.innerHTML = data;
+    }
+
+    async function demoFetch() {
+      result.innerHTML = 'Récupération de données...';
+      try {
+        const res = await fetch('https://jsonplaceholder.typicode.com/todos/1');
+        const data = await res.json();
+        result.innerHTML = `<strong>${data.title}</strong><br>Complété: ${data.completed}`;
+      } catch (e) {
+        result.innerHTML = 'Erreur: ' + e.message;
+      }
+    }
+  </script>
+</body>
+</html>

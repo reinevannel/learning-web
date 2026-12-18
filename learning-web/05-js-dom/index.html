@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>05 - JS + DOM Avancé</title>
+  <style>
+    body { font-family: system-ui; max-width: 700px; margin: 2rem auto; padding: 1rem; }
+    .card { border: 1px solid #ddd; padding: 1rem; margin: 0.5rem 0; border-radius: 8px; }
+    .highlight { background: #fef3c7; }
+  </style>
+</head>
+<body>
+  <a href="../index.html">← Retour</a>
+  <h1>Module 05 : JavaScript Avancé + DOM</h1>
+
+  <div id="liste"></div>
+  <button id="ajouter">Ajouter un élément</button>
+  <button id="supprimer">Supprimer le dernier</button>
+  <button id="toggle">Toggle classe</button>
+
+  <script>
+    const liste = document.getElementById('liste');
+    let compteur = 0;
+
+    document.getElementById('ajouter').addEventListener('click', () => {
+      compteur++;
+      const div = document.createElement('div');
+      div.className = 'card';
+      div.textContent = `Élément ${compteur}`;
+      div.addEventListener('click', () => div.classList.toggle('highlight'));
+      liste.appendChild(div);
+    });
+
+    document.getElementById('supprimer').addEventListener('click', () => {
+      if (liste.lastChild) liste.removeChild(liste.lastChild);
+    });
+
+    document.getElementById('toggle').addEventListener('click', () => {
+      document.querySelectorAll('.card').forEach(el => el.classList.toggle('highlight'));
+    });
+
+    // Création dynamique
+    const info = document.createElement('p');
+    info.textContent = 'Cliquez sur un élément pour le surligner.';
+    document.body.insertBefore(info, liste);
+  </script>
+</body>
+</html>

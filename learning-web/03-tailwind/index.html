@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 - Tailwind CSS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50">
+  <div class="max-w-4xl mx-auto p-8">
+    <a href="../index.html" class="text-blue-600 hover:underline">← Retour</a>
+    <h1 class="text-4xl font-bold mt-4 mb-8 text-slate-800">Module 03 : Tailwind CSS</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+        <div class="w-12 h-12 bg-blue-500 rounded-lg mb-4 flex items-center justify-center text-white text-2xl">1</div>
+        <h3 class="font-semibold text-lg">Utility First</h3>
+        <p class="text-slate-600 mt-2">Des classes utilitaires pour tout styliser rapidement.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+        <div class="w-12 h-12 bg-emerald-500 rounded-lg mb-4 flex items-center justify-center text-white text-2xl">2</div>
+        <h3 class="font-semibold text-lg">Responsive</h3>
+        <p class="text-slate-600 mt-2">md: grid-cols-3 pour le responsive.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+        <div class="w-12 h-12 bg-violet-500 rounded-lg mb-4 flex items-center justify-center text-white text-2xl">3</div>
+        <h3 class="font-semibold text-lg">Hover & Transitions</h3>
+        <p class="text-slate-600 mt-2">hover:shadow-xl transition-shadow</p>
+      </div>
+    </div>
+
+    <div class="mt-10 flex gap-4">
+      <button class="px-6 py-3 bg-blue-600 text-white rounded-xl font-medium hover:bg-blue-700 active:scale-95 transition">
+        Bouton primaire
+      </button>
+      <button class="px-6 py-3 border-2 border-slate-300 rounded-xl font-medium hover:bg-slate-100 transition">
+        Bouton secondaire
+      </button>
+    </div>
+  </div>
+</body>
+</html>

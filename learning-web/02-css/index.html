@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 - CSS Complet</title>
+  <style>
+    :root {
+      --primary: #3b82f6;
+      --bg: #f8fafc;
+      --radius: 12px;
+    }
+    body { font-family: system-ui; background: var(--bg); margin: 0; padding: 2rem; }
+    .container { max-width: 1000px; margin: auto; }
+    h1 { color: var(--primary); }
+
+    /* Flexbox */
+    .flex-demo {
+      display: flex;
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+    .flex-demo > div {
+      background: var(--primary);
+      color: white;
+      padding: 1rem;
+      border-radius: var(--radius);
+      flex: 1;
+    }
+
+    /* Grid */
+    .grid-demo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+    .grid-demo > div {
+      background: #10b981;
+      color: white;
+      padding: 2rem;
+      border-radius: var(--radius);
+      text-align: center;
+    }
+
+    /* Animation */
+    .box {
+      width: 80px; height: 80px;
+      background: #f59e0b;
+      border-radius: var(--radius);
+      animation: bounce 2s infinite;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    /* Transition */
+    .btn {
+      background: var(--primary);
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      background: #2563eb;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="../index.html">← Retour</a>
+    <h1>Module 02 : CSS Moderne</h1>
+
+    <h2>Variables CSS</h2>
+    <p>Les couleurs et rayons utilisent des variables définies dans :root.</p>
+
+    <h2>Flexbox</h2>
+    <div class="flex-demo">
+      <div>Item 1</div>
+      <div>Item 2</div>
+      <div>Item 3</div>
+    </div>
+
+    <h2>CSS Grid</h2>
+    <div class="grid-demo">
+      <div>A</div><div>B</div><div>C</div><div>D</div>
+    </div>
+
+    <h2>Animation</h2>
+    <div class="box"></div>
+
+    <h2>Transition au survol</h2>
+    <button class="btn">Survole-moi</button>
+  </div>
+</body>
+</html>

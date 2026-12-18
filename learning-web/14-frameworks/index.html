@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>14 - Frameworks (React CDN)</title>
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    body { font-family: system-ui; max-width: 700px; margin: 2rem auto; padding: 1rem; }
+  </style>
+</head>
+<body>
+  <a href="../index.html">← Retour</a>
+  <h1>Module 14 : Introduction aux Frameworks</h1>
+  <p>Exemple minimal de React via CDN (sans build).</p>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    function App() {
+      const [count, setCount] = React.useState(0);
+      return (
+        <div>
+          <h2>Compteur React</h2>
+          <p>Valeur : {count}</p>
+          <button onClick={() => setCount(count + 1)}>Incrémenter</button>
+          <button onClick={() => setCount(0)}>Reset</button>
+        </div>
+      );
+    }
+    ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+  </script>
+</body>
+</html>
