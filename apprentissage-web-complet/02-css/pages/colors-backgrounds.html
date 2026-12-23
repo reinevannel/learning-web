@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Couleurs & Backgrounds</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .color-box { height: 80px; border-radius: 8px; margin: 0.5rem 0; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Couleurs, Backgrounds & Borders</h1>
+
+    <div class="color-box" style="background: #3b82f6;">#3b82f6</div>
+    <div class="color-box" style="background: hsl(220, 90%, 56%);">hsl()</div>
+    <div class="color-box" style="background: linear-gradient(90deg, #6366f1, #a855f7);">gradient</div>
+    <div class="color-box" style="background: #1e293b; border: 4px solid #94a3b8; border-radius: 16px;">border + radius</div>
+
+    <section>
+      <h2>Points clés</h2>
+      <ul>
+        <li>Formats : hex, rgb/rgba, hsl/hsla</li>
+        <li><code>background</code>, <code>background-image</code>, gradients</li>
+        <li><code>border</code>, <code>border-radius</code>, <code>box-shadow</code></li>
+        <li>Variables CSS pour les couleurs (<code>--primary</code>)</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

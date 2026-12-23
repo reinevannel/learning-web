@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .responsive-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    @media (min-width: 640px) {
+      .responsive-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1024px) {
+      .responsive-grid { grid-template-columns: 1fr 1fr 1fr; }
+    }
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Responsive & Media Queries</h1>
+    <p>Redimensionne la fenêtre pour voir le changement.</p>
+
+    <div class="responsive-grid">
+      <div class="card">Carte 1</div>
+      <div class="card">Carte 2</div>
+      <div class="card">Carte 3</div>
+    </div>
+
+    <section>
+      <h2>Approche mobile-first</h2>
+      <pre><code>/* Mobile d'abord */
+.element { ... }
+
+/* Tablette et plus */
+@media (min-width: 640px) { ... }
+
+/* Desktop */
+@media (min-width: 1024px) { ... }</code></pre>
+    </section>
+  </main>
+</body>
+</html>

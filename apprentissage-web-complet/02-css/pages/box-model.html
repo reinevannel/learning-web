@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Model</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .box-demo {
+      width: 200px;
+      padding: 20px;
+      border: 8px solid #3b82f6;
+      margin: 20px;
+      background: #dbeafe;
+    }
+    .content-box { box-sizing: content-box; }
+    .border-box { box-sizing: border-box; background: #dcfce7; border-color: #16a34a; }
+  </style>
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Box Model & Box Sizing</h1>
+
+    <section>
+      <h2>Le Box Model</h2>
+      <p>Chaque élément est une boîte composée de :</p>
+      <ul>
+        <li><strong>Content</strong> : le contenu</li>
+        <li><strong>Padding</strong> : espace intérieur</li>
+        <li><strong>Border</strong> : bordure</li>
+        <li><strong>Margin</strong> : espace extérieur</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>box-sizing</h2>
+      <p><code>content-box</code> (défaut) : width = uniquement le contenu.<br>
+         <code>border-box</code> (recommandé) : width inclut padding + border.</p>
+
+      <div class="box-demo content-box">content-box<br>width: 200px</div>
+      <div class="box-demo border-box">border-box<br>width: 200px</div>
+    </section>
+
+    <section>
+      <h2>Bonne pratique</h2>
+      <pre><code>* { box-sizing: border-box; }</code></pre>
+      <p>À mettre en début de feuille de style.</p>
+    </section>
+  </main>
+</body>
+</html>

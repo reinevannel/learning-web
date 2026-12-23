@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concepts HTML</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Concepts fondamentaux</h1>
+
+    <section>
+      <h2>1. Structure minimale d’une page</h2>
+      <pre><code><!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Titre de la page</title>
+  <meta name="description" content="Description pour les moteurs de recherche">
+</head>
+<body>
+  <!-- Contenu visible -->
+</body>
+</html></code></pre>
+    </section>
+
+    <section>
+      <h2>2. Balises de bloc vs inline</h2>
+      <ul>
+        <li><strong>Bloc</strong> : prennent toute la largeur disponible (<code>div</code>, <code>p</code>, <code>h1</code>–<code>h6</code>, <code>section</code>, <code>article</code>…)</li>
+        <li><strong>Inline</strong> : restent dans le flux du texte (<code>span</code>, <code>a</code>, <code>strong</code>, <code>em</code>, <code>img</code>…)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Attributs globaux importants</h2>
+      <ul>
+        <li><code>id</code> : identifiant unique</li>
+        <li><code>class</code> : regroupement pour le style ou le JS</li>
+        <li><code>lang</code> : langue du contenu</li>
+        <li><code>title</code> : info-bulle</li>
+        <li><code>hidden</code> : masque l’élément</li>
+        <li><code>tabindex</code> : ordre de navigation clavier</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Bonnes pratiques</h2>
+      <ul>
+        <li>Un seul <code><h1></code> par page</li>
+        <li>Hiérarchie logique des titres (h1 → h2 → h3…)</li>
+        <li>Toujours fermer les balises</li>
+        <li>Utiliser des noms de classes descriptifs</li>
+        <li>Préférer la sémantique à des <code>div</code> partout</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

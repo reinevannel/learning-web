@@ -1,0 +1,9 @@
+:root {
+  --primary: #3b82f6;
+  --bg: #f8fafc;
+  --radius: 12px;
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+body { font-family: system-ui; background: var(--bg); margin: 0; }
+.container { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+h1 { color: var(--primary); }

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Transforms, Transitions & Animations</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .box {
+      width: 120px;
+      height: 120px;
+      background: #7c3aed;
+      margin: 1rem;
+      border-radius: 12px;
+      transition: transform 0.3s ease, background 0.3s;
+    }
+    .box:hover {
+      transform: scale(1.15) rotate(8deg);
+      background: #a855f7;
+    }
+    .animated {
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Transforms, Transitions & Animations</h1>
+
+    <section>
+      <h2>Transition au survol</h2>
+      <div class="box"></div>
+      <p>Survole le carré.</p>
+    </section>
+
+    <section>
+      <h2>Animation continue</h2>
+      <div class="box animated"></div>
+    </section>
+
+    <section>
+      <h2>Propriétés utiles</h2>
+      <ul>
+        <li><code>transform</code> : translate, rotate, scale, skew</li>
+        <li><code>transition</code> : animation douce entre deux états</li>
+        <li><code>@keyframes</code> + <code>animation</code> pour des animations complexes</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

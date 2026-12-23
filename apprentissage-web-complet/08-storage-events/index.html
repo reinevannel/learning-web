@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>08 - Storage & Événements</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 p-8">
+  <a href="../index.html" class="text-blue-600">← Retour</a>
+  <h1 class="text-3xl font-bold mt-4 mb-6">08. Storage & Événements</h1>
+
+  <div class="grid md:grid-cols-2 gap-6">
+    <!-- LocalStorage -->
+    <div class="bg-white p-6 rounded-xl shadow">
+      <h2 class="text-xl font-semibold mb-4">localStorage</h2>
+      <input id="ls-input" class="w-full border px-3 py-2 rounded mb-2" placeholder="Écrire une note">
+      <div class="space-x-2">
+        <button id="ls-save" class="px-3 py-1 bg-blue-600 text-white rounded">Sauvegarder</button>
+        <button id="ls-load" class="px-3 py-1 bg-slate-600 text-white rounded">Charger</button>
+        <button id="ls-clear" class="px-3 py-1 bg-red-500 text-white rounded">Effacer</button>
+      </div>
+      <div id="ls-out" class="mt-3 p-3 bg-slate-50 rounded min-h-[60px]"></div>
+    </div>
+
+    <!-- Événements avancés -->
+    <div class="bg-white p-6 rounded-xl shadow">
+      <h2 class="text-xl font-semibold mb-4">Événements + Délégation</h2>
+      <div id="zone" class="h-32 bg-slate-100 rounded flex items-center justify-center mb-3 cursor-pointer">
+        Clique, survole ou fais un clic droit
+      </div>
+      <div id="log" class="text-sm font-mono bg-slate-900 text-slate-100 p-3 rounded max-h-40 overflow-auto"></div>
+    </div>
+  </div>
+
+  <script src="storage-events.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Grid</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1rem;
+      background: #ecfdf5;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    .grid-item {
+      background: #059669;
+      color: white;
+      padding: 2rem;
+      border-radius: 6px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>CSS Grid</h1>
+    <p>Layout bidimensionnel idéal pour les mises en page complexes.</p>
+
+    <section>
+      <h2>Grille responsive</h2>
+      <div class="grid">
+        <div class="grid-item">A</div>
+        <div class="grid-item">B</div>
+        <div class="grid-item">C</div>
+        <div class="grid-item">D</div>
+        <div class="grid-item">E</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Concepts clés</h2>
+      <ul>
+        <li><code>display: grid</code></li>
+        <li><code>grid-template-columns</code> / <code>rows</code></li>
+        <li><code>gap</code></li>
+        <li><code>repeat(auto-fit, minmax(...))</code> pour le responsive</li>
+        <li><code>grid-column</code> / <code>grid-row</code> pour le placement</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

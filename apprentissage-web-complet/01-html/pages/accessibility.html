@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Accessibilité</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Accessibilité</h1>
+
+    <section>
+      <h2>Règles essentielles</h2>
+      <ul>
+        <li>Toujours un attribut <code>alt</code> descriptif sur les images (vide <code>alt=""</code> si décorative)</li>
+        <li>Labels correctement associés (<code>for</code> + <code>id</code>)</li>
+        <li>Contraste de couleurs suffisant</li>
+        <li>Navigation possible uniquement au clavier</li>
+        <li>Utiliser les landmarks sémantiques</li>
+        <li>Ne pas utiliser uniquement la couleur pour transmettre une information</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>ARIA (à utiliser avec modération)</h2>
+      <p>ARIA complète le HTML quand la sémantique native est insuffisante.</p>
+      <ul>
+        <li><code>aria-label</code> / <code>aria-labelledby</code></li>
+        <li><code>aria-describedby</code></li>
+        <li><code>aria-required="true"</code></li>
+        <li><code>aria-hidden="true"</code> pour les éléments purement décoratifs</li>
+        <li>Éviter de redéfinir un rôle déjà présent (ex. ne pas mettre <code>role="button"</code> sur un vrai <code><button></code>)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Exemple d’image accessible</h2>
+      <figure>
+        <img src="https://picsum.photos/700/350" alt="Paysage de montagne avec un lac turquoise au premier plan sous un ciel bleu">
+        <figcaption>Image avec texte alternatif précis et légende.</figcaption>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>

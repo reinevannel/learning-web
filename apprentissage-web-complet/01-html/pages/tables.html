@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Tableaux</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 0.75rem; text-align: left; }
+    th { background: #f1f5f9; }
+    caption { font-weight: bold; margin-bottom: 0.5rem; text-align: left; }
+  </style>
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Tableaux de données</h1>
+    <p>Les tableaux doivent être utilisés uniquement pour des données tabulaires (pas pour la mise en page).</p>
+
+    <table>
+      <caption>Liste des participants</caption>
+      <thead>
+        <tr>
+          <th scope="col">Nom</th>
+          <th scope="col">Rôle</th>
+          <th scope="col">Statut</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Alice Martin</td>
+          <td>Développeuse</td>
+          <td>Actif</td>
+        </tr>
+        <tr>
+          <td>Bob Dupont</td>
+          <td>Designer</td>
+          <td>Actif</td>
+        </tr>
+        <tr>
+          <td>Claire Bernard</td>
+          <td>Chef de projet</td>
+          <td>En congé</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section>
+      <h2>Bonnes pratiques</h2>
+      <ul>
+        <li>Toujours une <code><caption></code></li>
+        <li>Utiliser <code><thead></code>, <code><tbody></code></li>
+        <li><code>scope="col"</code> ou <code>scope="row"</code> sur les <code><th></code></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

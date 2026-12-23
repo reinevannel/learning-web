@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Médias & Liens</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Images, Vidéos & Liens</h1>
+
+    <section>
+      <h2>Images</h2>
+      <img src="https://picsum.photos/600/300" alt="Exemple d’image responsive" style="max-width:100%; height:auto; border-radius:8px;">
+      <p>Toujours ajouter <code>alt</code> et rendre l’image responsive (<code>max-width:100%</code>).</p>
+    </section>
+
+    <section>
+      <h2>Liens</h2>
+      <p><a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer">Lien externe vers MDN</a></p>
+      <p><a href="#bas">Lien vers une ancre sur la même page</a></p>
+      <ul>
+        <li><code>target="_blank"</code> + <code>rel="noopener noreferrer"</code> pour les liens externes</li>
+        <li>Texte de lien descriptif (éviter « cliquez ici »)</li>
+      </ul>
+    </section>
+
+    <section id="bas">
+      <h2>Vidéo / Audio</h2>
+      <p>Utiliser les balises natives <code><video></code> et <code><audio></code> avec des contrôles et des pistes de sous-titres quand c’est possible.</p>
+    </section>
+  </main>
+</body>
+</html>

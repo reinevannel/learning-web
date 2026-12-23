@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulaires Complets</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    form div { margin-bottom: 1rem; }
+    label { display: block; font-weight: 500; margin-bottom: 0.25rem; }
+    input, select, textarea { width: 100%; padding: 0.5rem; border: 1px solid #cbd5e1; border-radius: 6px; }
+    button { padding: 0.6rem 1.2rem; background: #1e40af; color: white; border: none; border-radius: 6px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Formulaires Accessibles</h1>
+
+    <form action="#" method="post">
+      <div>
+        <label for="nom">Nom complet <abbr title="obligatoire">*</abbr></label>
+        <input type="text" id="nom" name="nom" required aria-required="true" autocomplete="name" placeholder="Jean Dupont">
+      </div>
+
+      <div>
+        <label for="email">Email <abbr title="obligatoire">*</abbr></label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+      </div>
+
+      <div>
+        <label for="telephone">Téléphone</label>
+        <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+      </div>
+
+      <div>
+        <label for="sujet">Sujet</label>
+        <select id="sujet" name="sujet">
+          <option value="">— Choisir —</option>
+          <option value="contact">Contact général</option>
+          <option value="support">Support technique</option>
+          <option value="devis">Demande de devis</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Votre message..."></textarea>
+      </div>
+
+      <fieldset>
+        <legend>Préférences</legend>
+        <div>
+          <input type="checkbox" id="newsletter" name="newsletter">
+          <label for="newsletter" style="display:inline">Recevoir la newsletter</label>
+        </div>
+        <div>
+          <input type="radio" id="contact-email" name="contact-pref" value="email" checked>
+          <label for="contact-email" style="display:inline">Contact par email</label>
+        </div>
+        <div>
+          <input type="radio" id="contact-tel" name="contact-pref" value="tel">
+          <label for="contact-tel" style="display:inline">Contact par téléphone</label>
+        </div>
+      </fieldset>
+
+      <button type="submit">Envoyer le formulaire</button>
+    </form>
+  </main>
+</body>
+</html>

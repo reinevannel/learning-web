@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Flexbox</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .flex-container {
+      display: flex;
+      gap: 1rem;
+      background: #e0e7ff;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    .flex-item {
+      background: #4f46e5;
+      color: white;
+      padding: 1.5rem;
+      border-radius: 6px;
+      flex: 1;
+      text-align: center;
+    }
+    .flex-wrap { flex-wrap: wrap; }
+    .space-between { justify-content: space-between; }
+  </style>
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Flexbox</h1>
+    <p>Layout unidimensionnel (ligne ou colonne) très puissant pour les interfaces.</p>
+
+    <section>
+      <h2>Exemple de base</h2>
+      <div class="flex-container">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Propriétés principales</h2>
+      <ul>
+        <li><code>display: flex</code></li>
+        <li><code>flex-direction</code> : row | column</li>
+        <li><code>justify-content</code> : alignement sur l’axe principal</li>
+        <li><code>align-items</code> : alignement sur l’axe secondaire</li>
+        <li><code>gap</code> : espacement entre les éléments</li>
+        <li><code>flex: 1</code> : les éléments se partagent l’espace</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

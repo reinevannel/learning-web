@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Positioning</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .relative-box {
+      position: relative;
+      height: 150px;
+      background: #fef3c7;
+      border-radius: 8px;
+    }
+    .absolute-box {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #f59e0b;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+    }
+    .sticky-demo {
+      position: sticky;
+      top: 0;
+      background: #1e40af;
+      color: white;
+      padding: 0.75rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav"><a href="../index.html">← Retour</a></nav>
+  <main class="container">
+    <h1>Positioning</h1>
+
+    <section>
+      <h2>Valeurs principales</h2>
+      <ul>
+        <li><code>static</code> : position normale (défaut)</li>
+        <li><code>relative</code> : décalé par rapport à sa position normale</li>
+        <li><code>absolute</code> : positionné par rapport au parent positionné le plus proche</li>
+        <li><code>fixed</code> : fixé par rapport à la fenêtre</li>
+        <li><code>sticky</code> : reste en place jusqu’à un seuil puis se comporte comme fixed</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Exemple relative + absolute</h2>
+      <div class="relative-box">
+        Conteneur relative
+        <div class="absolute-box">Absolute</div>
+      </div>
+    </section>
+
+    <div class="sticky-demo">Je suis sticky</div>
+    <p>Descends la page pour voir le comportement sticky.</p>
+    <div style="height: 800px;"></div>
+  </main>
+</body>
+</html>

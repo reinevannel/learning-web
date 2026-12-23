@@ -1,0 +1,25 @@
+.flex-demo {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.flex-demo > div {
+  flex: 1;
+  background: var(--primary);
+  color: white;
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  text-align: center;
+}
+.grid-demo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+.grid-demo > div {
+  background: #10b981;
+  color: white;
+  padding: 2rem;
+  border-radius: var(--radius);
+  text-align: center;
+}
